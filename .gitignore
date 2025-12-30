@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.env
+
+# Frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Backend
+backend/node_modules/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
